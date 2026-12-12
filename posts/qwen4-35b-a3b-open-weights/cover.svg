@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1060" cy="110" r="150" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="120" cy="600" r="170" fill="#FFFFFF" opacity="0.4"/>
+
+  <!-- laptop shadow -->
+  <ellipse cx="600" cy="560" rx="380" ry="26" fill="#191F28" opacity="0.10"/>
+  <!-- laptop screen -->
+  <rect x="300" y="150" width="600" height="370" rx="28" fill="#191F28"/>
+  <rect x="326" y="176" width="548" height="318" rx="14" fill="#F7FAFF"/>
+  <!-- laptop base -->
+  <path d="M240 520 H960 a20 20 0 0 1 -20 26 H260 a20 20 0 0 1 -20 -26 Z" fill="#1B64DA"/>
+  <rect x="540" y="520" width="120" height="10" rx="5" fill="#3182F6"/>
+
+  <!-- expert grid on screen: 8x4, few active -->
+  <g transform="translate(372,214)">
+    <g fill="#D6E8FF">
+      <rect x="0" y="0" width="44" height="44" rx="10"/><rect x="58" y="0" width="44" height="44" rx="10"/><rect x="116" y="0" width="44" height="44" rx="10"/><rect x="174" y="0" width="44" height="44" rx="10"/><rect x="232" y="0" width="44" height="44" rx="10"/><rect x="290" y="0" width="44" height="44" rx="10"/><rect x="348" y="0" width="44" height="44" rx="10"/><rect x="406" y="0" width="44" height="44" rx="10"/>
+      <rect x="0" y="58" width="44" height="44" rx="10"/><rect x="58" y="58" width="44" height="44" rx="10"/><rect x="116" y="58" width="44" height="44" rx="10"/><rect x="174" y="58" width="44" height="44" rx="10"/><rect x="232" y="58" width="44" height="44" rx="10"/><rect x="290" y="58" width="44" height="44" rx="10"/><rect x="348" y="58" width="44" height="44" rx="10"/><rect x="406" y="58" width="44" height="44" rx="10"/>
+      <rect x="0" y="116" width="44" height="44" rx="10"/><rect x="58" y="116" width="44" height="44" rx="10"/><rect x="116" y="116" width="44" height="44" rx="10"/><rect x="174" y="116" width="44" height="44" rx="10"/><rect x="232" y="116" width="44" height="44" rx="10"/><rect x="290" y="116" width="44" height="44" rx="10"/><rect x="348" y="116" width="44" height="44" rx="10"/><rect x="406" y="116" width="44" height="44" rx="10"/>
+    </g>
+    <g fill="#3182F6">
+      <rect x="58" y="0" width="44" height="44" rx="10"/>
+      <rect x="290" y="58" width="44" height="44" rx="10"/>
+      <rect x="174" y="116" width="44" height="44" rx="10"/>
+    </g>
+    <rect x="406" y="116" width="44" height="44" rx="10" fill="#3FB950"/>
+  </g>
+  <!-- progress / token bar -->
+  <rect x="372" y="410" width="456" height="18" rx="9" fill="#D6E8FF"/>
+  <rect x="372" y="410" width="300" height="18" rx="9" fill="#3182F6"/>
+  <rect x="372" y="446" width="200" height="14" rx="7" fill="#C5D4EA"/>
+  <rect x="586" y="446" width="120" height="14" rx="7" fill="#C5D4EA"/>
+
+  <!-- chips -->
+  <g>
+    <rect x="50" y="118" width="232" height="70" rx="35" fill="#191F28" opacity="0.12" transform="translate(5,7)"/>
+    <rect x="50" y="118" width="232" height="70" rx="35" fill="#191F28"/>
+    <text x="166" y="164" font-family="DejaVu Sans Mono, monospace" font-size="32" font-weight="bold" fill="#FFFFFF" text-anchor="middle">35B·A3B</text>
+  </g>
+  <g>
+    <rect x="932" y="244" width="230" height="64" rx="32" fill="#191F28" opacity="0.10" transform="translate(5,7)"/>
+    <rect x="932" y="244" width="230" height="64" rx="32" fill="#3FB950"/>
+    <text x="1047" y="286" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Apache 2.0</text>
+  </g>
+  <g>
+    <rect x="70" y="372" width="200" height="64" rx="32" fill="#191F28" opacity="0.10" transform="translate(5,7)"/>
+    <rect x="70" y="372" width="200" height="64" rx="32" fill="#FFFFFF"/>
+    <text x="170" y="414" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="bold" fill="#1B64DA" text-anchor="middle">1M ctx</text>
+  </g>
+  <g>
+    <rect x="918" y="420" width="196" height="64" rx="32" fill="#191F28" opacity="0.10" transform="translate(5,7)"/>
+    <rect x="918" y="420" width="196" height="64" rx="32" fill="#F04452"/>
+    <text x="1016" y="462" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle">idx 25</text>
+  </g>
+  <!-- download arrow badge -->
+  <g transform="translate(900,92)">
+    <circle cx="50" cy="50" r="50" fill="#191F28" opacity="0.10" transform="translate(5,7)"/>
+    <circle cx="50" cy="50" r="50" fill="#1B64DA"/>
+    <path d="M50 24 V64 M32 48 L50 66 L68 48" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="72" width="44" height="8" rx="4" fill="#FFFFFF"/>
+  </g>
+</svg>

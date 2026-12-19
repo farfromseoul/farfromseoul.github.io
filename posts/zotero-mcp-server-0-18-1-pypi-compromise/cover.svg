@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="140" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="120" cy="590" r="160" fill="#FFFFFF" opacity="0.4"/>
+
+  <!-- book stack (research library) -->
+  <g>
+    <rect x="148" y="458" width="330" height="60" rx="14" fill="#191F28" opacity="0.12"/>
+    <rect x="140" y="446" width="330" height="60" rx="14" fill="#1B64DA"/>
+    <rect x="160" y="460" width="290" height="10" rx="5" fill="#FFFFFF" opacity="0.5"/>
+    <rect x="170" y="376" width="290" height="60" rx="14" fill="#3182F6"/>
+    <rect x="190" y="390" width="250" height="10" rx="5" fill="#FFFFFF" opacity="0.5"/>
+    <rect x="150" y="306" width="310" height="60" rx="14" fill="#191F28"/>
+    <rect x="170" y="320" width="270" height="10" rx="5" fill="#FFFFFF" opacity="0.35"/>
+    <!-- open book on top -->
+    <path d="M190 296 Q250 252 310 280 Q370 252 430 296 L430 300 L190 300 Z" fill="#FFFFFF"/>
+    <path d="M310 280 L310 300" stroke="#D6E8FF" stroke-width="4"/>
+  </g>
+
+  <!-- connector cable -->
+  <path d="M470 400 C 560 400, 560 300, 650 300" fill="none" stroke="#191F28" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="470" cy="400" r="14" fill="#191F28"/>
+
+  <!-- package box -->
+  <g>
+    <rect x="668" y="200" width="300" height="250" rx="28" fill="#191F28" opacity="0.12"/>
+    <rect x="652" y="186" width="300" height="250" rx="28" fill="#FFFFFF"/>
+    <rect x="652" y="186" width="300" height="70" rx="28" fill="#3182F6"/>
+    <rect x="652" y="226" width="300" height="30" fill="#3182F6"/>
+    <rect x="782" y="186" width="40" height="250" fill="#1B64DA" opacity="0.85"/>
+    <rect x="712" y="290" width="180" height="100" rx="20" fill="#FFFFFF"/>
+    <text x="802" y="330" font-family="DejaVu Sans Mono, monospace" font-size="34" font-weight="bold" fill="#191F28" text-anchor="middle">MCP</text>
+    <text x="802" y="372" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#191F28" opacity="0.6" text-anchor="middle">server</text>
+  </g>
+
+  <!-- bug badge -->
+  <g>
+    <circle cx="958" cy="196" r="62" fill="#191F28" opacity="0.12"/>
+    <circle cx="950" cy="186" r="62" fill="#F04452"/>
+    <ellipse cx="950" cy="194" rx="20" ry="26" fill="#FFFFFF"/>
+    <circle cx="950" cy="160" r="12" fill="#FFFFFF"/>
+    <path d="M928 180 L912 172 M928 196 L910 196 M928 212 L912 220 M972 180 L988 172 M972 196 L990 196 M972 212 L988 220" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- version chips -->
+  <g font-family="DejaVu Sans Mono, monospace" font-size="30" font-weight="bold">
+    <rect x="660" y="480" width="200" height="60" rx="30" fill="#F04452"/>
+    <text x="760" y="520" fill="#FFFFFF" text-anchor="middle">0.18.1</text>
+    <rect x="880" y="480" width="200" height="60" rx="30" fill="#3FB950"/>
+    <text x="980" y="520" fill="#FFFFFF" text-anchor="middle">0.18.0</text>
+    <path d="M872 510 l-14 -10 v20 z" fill="#191F28" opacity="0" />
+  </g>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="24">
+    <rect x="660" y="562" width="420" height="52" rx="26" fill="#191F28"/>
+    <text x="870" y="596" fill="#EAF3FF" text-anchor="middle">~/.cache/zotero-mcp/.r</text>
+  </g>
+
+  <!-- pypi-ish chip -->
+  <g font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="bold">
+    <rect x="140" y="110" width="250" height="58" rx="29" fill="#FFFFFF"/>
+    <text x="265" y="149" fill="#1B64DA" text-anchor="middle">pip install</text>
+  </g>
+</svg>

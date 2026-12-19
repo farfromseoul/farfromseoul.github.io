@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="90" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="130" cy="590" r="120" fill="#FFFFFF" opacity="0.4"/>
+
+  <!-- calendar -->
+  <rect x="148" y="148" width="440" height="410" rx="36" fill="#191F28" opacity="0.10"/>
+  <rect x="136" y="132" width="440" height="410" rx="36" fill="#FFFFFF"/>
+  <path d="M136 168 a36 36 0 0 1 36 -36 h368 a36 36 0 0 1 36 36 v52 h-440 z" fill="#3182F6"/>
+  <rect x="206" y="104" width="22" height="64" rx="11" fill="#191F28"/>
+  <rect x="484" y="104" width="22" height="64" rx="11" fill="#191F28"/>
+  <text x="356" y="196" font-family="Pretendard, 'Noto Sans KR', sans-serif" font-size="40" font-weight="800" fill="#FFFFFF" text-anchor="middle">DEC</text>
+  <!-- grid -->
+  <g fill="#EAF3FF">
+    <rect x="170" y="246" width="70" height="56" rx="14"/>
+    <rect x="252" y="246" width="70" height="56" rx="14"/>
+    <rect x="334" y="246" width="70" height="56" rx="14"/>
+    <rect x="416" y="246" width="70" height="56" rx="14"/>
+    <rect x="498" y="246" width="44" height="56" rx="14"/>
+    <rect x="170" y="316" width="70" height="56" rx="14"/>
+    <rect x="334" y="316" width="70" height="56" rx="14"/>
+    <rect x="416" y="316" width="70" height="56" rx="14"/>
+    <rect x="498" y="316" width="44" height="56" rx="14"/>
+    <rect x="170" y="386" width="70" height="56" rx="14"/>
+    <rect x="252" y="386" width="70" height="56" rx="14"/>
+    <rect x="334" y="386" width="70" height="56" rx="14"/>
+    <rect x="416" y="386" width="70" height="56" rx="14"/>
+    <rect x="170" y="456" width="70" height="56" rx="14"/>
+    <rect x="252" y="456" width="70" height="56" rx="14"/>
+  </g>
+  <!-- highlighted Tuesday -->
+  <rect x="252" y="316" width="70" height="56" rx="14" fill="#F04452"/>
+  <text x="287" y="354" font-family="Pretendard, 'Noto Sans KR', sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">8</text>
+
+  <!-- shield -->
+  <path d="M842 176 L1004 230 V356 C1004 452 936 516 842 552 C748 516 680 452 680 356 V230 Z" fill="#191F28" opacity="0.12" transform="translate(12 14)"/>
+  <path d="M842 176 L1004 230 V356 C1004 452 936 516 842 552 C748 516 680 452 680 356 V230 Z" fill="#1B64DA"/>
+  <path d="M842 212 L972 256 V356 C972 432 920 484 842 514 C764 484 712 432 712 356 V256 Z" fill="#3182F6"/>
+  <!-- bandage patch -->
+  <g transform="rotate(-30 842 360)">
+    <rect x="752" y="324" width="180" height="72" rx="36" fill="#FFFFFF"/>
+    <rect x="806" y="324" width="72" height="72" fill="#EAF3FF"/>
+    <circle cx="826" cy="346" r="5" fill="#3182F6"/>
+    <circle cx="858" cy="346" r="5" fill="#3182F6"/>
+    <circle cx="826" cy="374" r="5" fill="#3182F6"/>
+    <circle cx="858" cy="374" r="5" fill="#3182F6"/>
+  </g>
+
+  <!-- chips -->
+  <rect x="640" y="86" width="230" height="58" rx="29" fill="#191F28"/>
+  <text x="755" y="125" font-family="'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle">1,326 CVE</text>
+
+  <rect x="900" y="586" width="220" height="56" rx="28" fill="#F04452"/>
+  <text x="1010" y="623" font-family="'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">105 critical</text>
+
+  <rect x="640" y="586" width="236" height="56" rx="28" fill="#FFFFFF"/>
+  <circle cx="672" cy="614" r="12" fill="#3FB950"/>
+  <text x="772" y="623" font-family="'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="24" font-weight="700" fill="#191F28" text-anchor="middle">rotate keys</text>
+</svg>

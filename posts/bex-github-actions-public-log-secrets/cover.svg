@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF3FF"/><stop offset="1" stop-color="#D6E8FF"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1090" cy="100" r="150" fill="#FFF" opacity=".45"/><circle cx="90" cy="600" r="170" fill="#FFF" opacity=".4"/>
+  <!-- log window -->
+  <rect x="122" y="122" width="620" height="440" rx="32" fill="#191F28" opacity=".12"/>
+  <rect x="110" y="108" width="620" height="440" rx="32" fill="#191F28"/>
+  <circle cx="152" cy="146" r="9" fill="#F04452"/><circle cx="180" cy="146" r="9" fill="#FFF" opacity=".5"/><circle cx="208" cy="146" r="9" fill="#3FB950"/>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="25">
+    <text x="420" y="155" fill="#EAF3FF" opacity=".7" text-anchor="middle" font-size="22">build log · public</text>
+    <g fill="#3FB950" font-weight="bold"><text x="150" y="222">✓</text><text x="150" y="276">✓</text><text x="150" y="494">✓</text></g>
+    <text x="188" y="222" fill="#EAF3FF">checkout</text>
+    <text x="188" y="276" fill="#EAF3FF">TOKEN=</text>
+    <rect x="286" y="250" width="104" height="36" rx="10" fill="#3182F6"/><text x="338" y="280" fill="#FFF" text-anchor="middle">***</text>
+    <rect x="140" y="312" width="560" height="134" rx="18" fill="#F04452"/>
+    <g fill="#FFF"><text x="420" y="350" text-anchor="middle">H4sIAAAAAAAAA3Wk9vZ2xl</text><text x="420" y="388" text-anchor="middle">c2VjcmV0IGtleXMgaGVyZQ</text><text x="420" y="426" text-anchor="middle">b64 … b64 … b64 … b64</text></g>
+    <text x="188" y="494" fill="#EAF3FF">job succeeded</text>
+  </g>
+  <!-- leak path -->
+  <path d="M716 379 C780 379 776 330 838 330" fill="none" stroke="#F04452" stroke-width="10" stroke-linecap="round" stroke-dasharray="4 22"/>
+  <!-- key -->
+  <g transform="translate(12 14)" opacity=".12" fill="none" stroke="#191F28" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"><circle cx="920" cy="330" r="56"/><path d="M976 330H1110M1060 330V374M1106 330V384"/></g>
+  <g fill="none" stroke="#1B64DA" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"><circle cx="920" cy="330" r="56"/><path d="M976 330H1110M1060 330V374M1106 330V384"/></g>
+  <!-- chips -->
+  <g font-family="DejaVu Sans Mono, monospace" font-weight="bold" text-anchor="middle">
+    <rect x="820" y="168" width="290" height="62" rx="31" fill="#FFF"/><text x="965" y="208" font-size="26" fill="#1B64DA">*** ≠ safe</text>
+    <rect x="820" y="460" width="290" height="62" rx="31" fill="#3FB950"/><text x="965" y="500" font-size="26" fill="#FFF">rotate keys</text>
+  </g>
+</svg>

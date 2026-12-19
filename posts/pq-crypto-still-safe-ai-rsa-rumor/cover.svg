@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- lattice grid -->
+  <g fill="#3182F6" opacity="0.28">
+    <circle cx="90" cy="110" r="7"/><circle cx="170" cy="90" r="7"/><circle cx="250" cy="70" r="7"/>
+    <circle cx="110" cy="190" r="7"/><circle cx="190" cy="170" r="7"/><circle cx="270" cy="150" r="7"/>
+    <circle cx="130" cy="270" r="7"/><circle cx="210" cy="250" r="7"/><circle cx="290" cy="230" r="7"/>
+    <circle cx="150" cy="350" r="7"/><circle cx="230" cy="330" r="7"/><circle cx="310" cy="310" r="7"/>
+    <circle cx="170" cy="430" r="7"/><circle cx="250" cy="410" r="7"/><circle cx="330" cy="390" r="7"/>
+    <circle cx="190" cy="510" r="7"/><circle cx="270" cy="490" r="7"/><circle cx="350" cy="470" r="7"/>
+    <circle cx="210" cy="590" r="7"/><circle cx="290" cy="570" r="7"/><circle cx="370" cy="550" r="7"/>
+    <circle cx="960" cy="560" r="7"/><circle cx="1040" cy="540" r="7"/><circle cx="1120" cy="520" r="7"/>
+    <circle cx="980" cy="640" r="7"/><circle cx="1060" cy="620" r="7"/><circle cx="1140" cy="600" r="7"/>
+  </g>
+  <g stroke="#3182F6" stroke-width="3" opacity="0.18">
+    <line x1="90" y1="110" x2="370" y2="550"/><line x1="170" y1="90" x2="290" y2="570"/>
+    <line x1="90" y1="110" x2="250" y2="70"/><line x1="130" y1="270" x2="290" y2="230"/>
+    <line x1="170" y1="430" x2="330" y2="390"/>
+  </g>
+
+  <!-- shield shadow + shield -->
+  <path d="M612 128 L792 188 L792 340 C792 450 712 520 612 560 C512 520 432 450 432 340 L432 188 Z" fill="#191F28" opacity="0.10" transform="translate(10,14)"/>
+  <path d="M612 128 L792 188 L792 340 C792 450 712 520 612 560 C512 520 432 450 432 340 L432 188 Z" fill="#3182F6"/>
+  <path d="M612 160 L762 210 L762 340 C762 432 696 492 612 526 C528 492 462 432 462 340 L462 210 Z" fill="#1B64DA"/>
+  <!-- lattice inside shield -->
+  <g fill="#EAF3FF" opacity="0.55">
+    <circle cx="540" cy="250" r="6"/><circle cx="600" cy="236" r="6"/><circle cx="660" cy="222" r="6"/>
+    <circle cx="552" cy="310" r="6"/><circle cx="612" cy="296" r="6"/><circle cx="672" cy="282" r="6"/><circle cx="720" cy="270" r="6"/>
+    <circle cx="504" cy="324" r="6"/>
+  </g>
+  <!-- lock -->
+  <rect x="547" y="334" width="130" height="110" rx="22" fill="#191F28" opacity="0.18" transform="translate(6,8)"/>
+  <path d="M572 340 L572 310 C572 286 590 270 612 270 C634 270 652 286 652 310 L652 340" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+  <rect x="547" y="334" width="130" height="110" rx="22" fill="#FFFFFF"/>
+  <circle cx="612" cy="380" r="14" fill="#191F28"/>
+  <rect x="606" y="384" width="12" height="32" rx="6" fill="#191F28"/>
+
+  <!-- green check badge -->
+  <circle cx="770" cy="468" r="44" fill="#191F28" opacity="0.12" transform="translate(5,7)"/>
+  <circle cx="770" cy="468" r="44" fill="#3FB950"/>
+  <path d="M749 469 L764 484 L793 453" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- rumor bubble (crossed out) -->
+  <g transform="translate(860,120)">
+    <rect x="6" y="8" width="270" height="110" rx="26" fill="#191F28" opacity="0.10"/>
+    <rect x="0" y="0" width="270" height="110" rx="26" fill="#FFFFFF"/>
+    <path d="M60 106 L44 146 L96 108 Z" fill="#FFFFFF"/>
+    <text x="135" y="68" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="34" font-weight="700" fill="#191F28">RSA broken?</text>
+    <line x1="28" y1="56" x2="242" y2="56" stroke="#F04452" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- chips -->
+  <g font-family="DejaVu Sans Mono, monospace" font-weight="700">
+    <rect x="866" y="314" width="230" height="62" rx="31" fill="#191F28" opacity="0.10" transform="translate(4,6)"/>
+    <rect x="866" y="314" width="230" height="62" rx="31" fill="#191F28"/>
+    <text x="981" y="355" text-anchor="middle" font-size="28" fill="#FFFFFF">ML-KEM</text>
+
+    <rect x="866" y="400" width="230" height="62" rx="31" fill="#191F28" opacity="0.10" transform="translate(4,6)"/>
+    <rect x="866" y="400" width="230" height="62" rx="31" fill="#FFFFFF"/>
+    <text x="981" y="441" text-anchor="middle" font-size="23" fill="#1B64DA">2^1000 ≫ 2^128</text>
+
+    <rect x="60" y="560" width="150" height="58" rx="29" fill="#191F28" opacity="0.10" transform="translate(4,6)"/>
+    <rect x="60" y="560" width="150" height="58" rx="29" fill="#3FB950"/>
+    <text x="135" y="598" text-anchor="middle" font-size="28" fill="#FFFFFF">PQ 73%</text>
+  </g>
+</svg>

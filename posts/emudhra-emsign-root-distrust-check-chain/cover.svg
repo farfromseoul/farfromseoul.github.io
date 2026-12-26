@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="150" fill="#3182F6" opacity="0.08"/>
+  <circle cx="120" cy="600" r="180" fill="#1B64DA" opacity="0.07"/>
+
+  <!-- chain: root -> intermediate -> leaf (vertical cards) -->
+  <!-- root card -->
+  <rect x="148" y="98" width="360" height="130" rx="26" fill="#191F28" opacity="0.12"/>
+  <rect x="140" y="88" width="360" height="130" rx="26" fill="#FFFFFF"/>
+  <rect x="140" y="88" width="360" height="130" rx="26" fill="none" stroke="#F04452" stroke-width="5" stroke-dasharray="14 10"/>
+  <circle cx="210" cy="153" r="36" fill="#FDE4E7"/>
+  <path d="M195 138 L225 168 M225 138 L195 168" stroke="#F04452" stroke-width="9" stroke-linecap="round"/>
+  <text x="268" y="145" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" fill="#191F28">ROOT CA</text>
+  <text x="268" y="185" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#F04452">distrusted</text>
+
+  <!-- broken link between root and intermediate -->
+  <rect x="295" y="232" width="22" height="44" rx="11" fill="none" stroke="#8B95A1" stroke-width="7"/>
+  <rect x="323" y="262" width="22" height="44" rx="11" fill="none" stroke="#8B95A1" stroke-width="7" transform="rotate(18 334 284)"/>
+
+  <!-- intermediate card -->
+  <rect x="148" y="318" width="360" height="120" rx="26" fill="#191F28" opacity="0.12"/>
+  <rect x="140" y="308" width="360" height="120" rx="26" fill="#FFFFFF"/>
+  <rect x="172" y="340" width="56" height="56" rx="14" fill="#3182F6"/>
+  <circle cx="200" cy="362" r="10" fill="#FFFFFF"/>
+  <rect x="190" y="372" width="20" height="16" rx="4" fill="#FFFFFF"/>
+  <text x="252" y="362" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#191F28">Intermediate</text>
+  <text x="252" y="398" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#F04452">key = 0x2a ?!</text>
+
+  <!-- link -->
+  <rect x="306" y="440" width="28" height="40" rx="14" fill="none" stroke="#3182F6" stroke-width="7"/>
+
+  <!-- leaf card -->
+  <rect x="148" y="500" width="360" height="110" rx="26" fill="#191F28" opacity="0.12"/>
+  <rect x="140" y="490" width="360" height="110" rx="26" fill="#FFFFFF"/>
+  <text x="172" y="540" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#191F28">yourdomain.com</text>
+  <text x="172" y="578" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#4E5968">TLS certificate</text>
+
+  <!-- browser window with warning -->
+  <rect x="628" y="138" width="470" height="330" rx="30" fill="#191F28" opacity="0.13"/>
+  <rect x="616" y="124" width="470" height="330" rx="30" fill="#FFFFFF"/>
+  <rect x="616" y="124" width="470" height="62" rx="30" fill="#191F28"/>
+  <rect x="616" y="160" width="470" height="26" fill="#191F28"/>
+  <circle cx="654" cy="155" r="9" fill="#F04452"/>
+  <circle cx="682" cy="155" r="9" fill="#FFB800"/>
+  <circle cx="710" cy="155" r="9" fill="#3FB950"/>
+  <rect x="740" y="140" width="320" height="30" rx="15" fill="#333D4B"/>
+  <text x="760" y="162" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#B0B8C1">https://</text>
+  <!-- warning triangle -->
+  <path d="M851 222 L921 344 L781 344 Z" fill="#F04452" stroke="#F04452" stroke-width="18" stroke-linejoin="round"/>
+  <rect x="844" y="258" width="14" height="46" rx="7" fill="#FFFFFF"/>
+  <circle cx="851" cy="322" r="8" fill="#FFFFFF"/>
+  <text x="851" y="408" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#191F28">NOT TRUSTED</text>
+
+  <!-- terminal chip -->
+  <rect x="628" y="508" width="460" height="92" rx="22" fill="#191F28" opacity="0.13"/>
+  <rect x="616" y="496" width="460" height="92" rx="22" fill="#191F28"/>
+  <text x="644" y="536" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#3FB950">$ openssl s_client</text>
+  <text x="644" y="570" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#8EC0FF">  -showcerts  → i: ?</text>
+
+  <!-- check chip -->
+  <rect x="930" y="56" width="200" height="52" rx="26" fill="#3FB950"/>
+  <text x="1030" y="90" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">re-issue ✓</text>
+</svg>

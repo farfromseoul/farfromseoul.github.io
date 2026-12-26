@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="150" fill="#3182F6" opacity="0.08"/>
+  <circle cx="120" cy="590" r="170" fill="#1B64DA" opacity="0.07"/>
+
+  <!-- left card: retired models -->
+  <rect x="118" y="168" width="380" height="380" rx="36" fill="#191F28" opacity="0.10"/>
+  <rect x="100" y="150" width="380" height="380" rx="36" fill="#FFFFFF"/>
+  <rect x="100" y="150" width="380" height="70" rx="36" fill="#191F28"/>
+  <rect x="100" y="185" width="380" height="35" fill="#191F28"/>
+  <circle cx="140" cy="185" r="9" fill="#F04452"/>
+  <circle cx="168" cy="185" r="9" fill="#F7B84B"/>
+  <circle cx="196" cy="185" r="9" fill="#3FB950"/>
+  <text x="300" y="194" font-family="DejaVu Sans Mono, monospace" font-size="24" fill="#EAF3FF" text-anchor="middle">model:</text>
+
+  <g font-family="DejaVu Sans Mono, monospace" font-size="30" fill="#8B95A1">
+    <text x="140" y="280">gpt-5</text>
+    <text x="140" y="335">gpt-5-mini</text>
+    <text x="140" y="390">gpt-5-nano</text>
+    <text x="140" y="445">o3</text>
+    <text x="140" y="500">o3-pro</text>
+  </g>
+  <g stroke="#F04452" stroke-width="5" stroke-linecap="round">
+    <line x1="134" y1="270" x2="240" y2="270"/>
+    <line x1="134" y1="325" x2="330" y2="325"/>
+    <line x1="134" y1="380" x2="330" y2="380"/>
+    <line x1="134" y1="435" x2="180" y2="435"/>
+    <line x1="134" y1="490" x2="258" y2="490"/>
+  </g>
+  <!-- stop badge -->
+  <circle cx="436" cy="476" r="36" fill="#F04452"/>
+  <rect x="418" y="458" width="36" height="36" rx="6" fill="#FFFFFF"/>
+
+  <!-- arrow -->
+  <rect x="520" y="318" width="120" height="44" rx="22" fill="#3182F6"/>
+  <path d="M630 300 L690 340 L630 380 Z" fill="#3182F6" stroke="#3182F6" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- right card: new models -->
+  <rect x="738" y="168" width="380" height="380" rx="36" fill="#191F28" opacity="0.10"/>
+  <rect x="720" y="150" width="380" height="380" rx="36" fill="#FFFFFF"/>
+  <rect x="720" y="150" width="380" height="70" rx="36" fill="#1B64DA"/>
+  <rect x="720" y="185" width="380" height="35" fill="#1B64DA"/>
+  <text x="910" y="194" font-family="DejaVu Sans Mono, monospace" font-size="24" fill="#FFFFFF" text-anchor="middle">migrate to</text>
+
+  <g font-family="DejaVu Sans Mono, monospace" font-size="30" fill="#191F28">
+    <rect x="752" y="248" width="316" height="62" rx="31" fill="#EAF3FF"/>
+    <text x="910" y="290" text-anchor="middle">gpt-6.2-sol</text>
+    <rect x="752" y="330" width="316" height="62" rx="31" fill="#EAF3FF"/>
+    <text x="910" y="372" text-anchor="middle">gpt-6.1-terra</text>
+    <rect x="752" y="412" width="316" height="62" rx="31" fill="#EAF3FF"/>
+    <text x="910" y="454" text-anchor="middle">gpt-6-luna</text>
+  </g>
+  <circle cx="1064" cy="500" r="30" fill="#3FB950"/>
+  <path d="M1050 500 L1060 511 L1079 489" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- date chips -->
+  <rect x="100" y="580" width="230" height="56" rx="28" fill="#191F28"/>
+  <text x="215" y="617" font-family="DejaVu Sans Mono, monospace" font-size="26" fill="#FFFFFF" text-anchor="middle">12-11 off</text>
+  <rect x="350" y="580" width="300" height="56" rx="28" fill="#F04452"/>
+  <text x="500" y="617" font-family="DejaVu Sans Mono, monospace" font-size="26" fill="#FFFFFF" text-anchor="middle">fine-tune 12-15</text>
+  <rect x="670" y="580" width="260" height="56" rx="28" fill="#3182F6"/>
+  <text x="800" y="617" font-family="DejaVu Sans Mono, monospace" font-size="26" fill="#FFFFFF" text-anchor="middle">input +60%</text>
+
+  <text x="100" y="105" font-family="DejaVu Sans, sans-serif" font-size="40" font-weight="bold" fill="#191F28">API</text>
+  <rect x="190" y="72" width="170" height="46" rx="23" fill="#FFFFFF"/>
+  <text x="275" y="104" font-family="DejaVu Sans Mono, monospace" font-size="24" fill="#1B64DA" text-anchor="middle">swap ID</text>
+</svg>

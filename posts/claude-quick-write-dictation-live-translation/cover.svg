@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans Mono, monospace" font-weight="700">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF3FF"/><stop offset="1" stop-color="#D6E8FF"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3182F6"/><stop offset="1" stop-color="#1B64DA"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="1110" cy="70" r="150" fill="#fff" opacity=".35"/><circle cx="70" cy="620" r="160" fill="#fff" opacity=".3"/>
+<!-- app window -->
+<rect x="92" y="112" width="620" height="440" rx="40" fill="#191F28" opacity=".09"/>
+<rect x="80" y="98" width="620" height="440" rx="40" fill="#fff"/>
+<path d="M80 138a40 40 0 0 1 40-40h540a40 40 0 0 1 40 40v22H80Z" fill="#191F28"/>
+<circle cx="124" cy="130" r="10" fill="#F04452"/><circle cx="156" cy="130" r="10" fill="#FFC342"/><circle cx="188" cy="130" r="10" fill="#3FB950"/>
+<g fill="#D6E8FF"><rect x="122" y="200" width="300" height="20" rx="10"/><rect x="122" y="236" width="420" height="20" rx="10"/><rect x="122" y="272" width="250" height="20" rx="10"/></g>
+<!-- input field -->
+<rect x="116" y="338" width="548" height="150" rx="26" fill="#EAF3FF" stroke="#3182F6" stroke-width="5"/>
+<text x="146" y="402" font-size="30" fill="#191F28">Let's meet at 4.</text>
+<rect x="462" y="374" width="6" height="38" rx="3" fill="#3182F6"/>
+<g fill="#3182F6" opacity=".55"><rect x="146" y="432" width="200" height="16" rx="8"/></g>
+<!-- sparkle -->
+<path d="M612 360l8 18 18 8-18 8-8 18-8-18-18-8 18-8Z" fill="#3182F6"/>
+<!-- mic -->
+<circle cx="902" cy="292" r="150" fill="#191F28" opacity=".08" transform="translate(12 14)"/>
+<circle cx="902" cy="292" r="150" fill="url(#b)"/>
+<rect x="866" y="196" width="72" height="130" rx="36" fill="#fff"/>
+<path d="M836 290a66 66 0 0 0 132 0" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+<path d="M902 356v34M872 392h60" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+<!-- waves -->
+<g fill="none" stroke="#1B64DA" stroke-width="10" stroke-linecap="round"><path d="M1078 236a80 80 0 0 1 0 112"/><path d="M1110 206a124 124 0 0 1 0 172" opacity=".55"/></g>
+<!-- held key -->
+<rect x="796" y="496" width="212" height="86" rx="22" fill="#191F28" opacity=".12" transform="translate(0 10)"/>
+<rect x="796" y="490" width="212" height="86" rx="22" fill="#191F28"/>
+<text x="902" y="544" font-size="30" fill="#fff" text-anchor="middle">hold</text>
+<!-- chips -->
+<rect x="100" y="574" width="212" height="58" rx="29" fill="#fff"/><circle cx="134" cy="603" r="9" fill="#F04452"/><text x="216" y="612" font-size="24" fill="#191F28" text-anchor="middle">beta</text>
+<rect x="336" y="574" width="236" height="58" rx="29" fill="#191F28"/><text x="454" y="612" font-size="24" fill="#fff" text-anchor="middle">60 langs</text>
+<rect x="760" y="70" width="280" height="58" rx="29" fill="#fff"/><circle cx="794" cy="99" r="9" fill="#3FB950"/><text x="914" y="108" font-size="24" fill="#191F28" text-anchor="middle">audio: no save</text>
+</svg>

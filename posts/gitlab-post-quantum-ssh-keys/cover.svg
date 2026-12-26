@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1060" cy="110" r="150" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="140" cy="590" r="120" fill="#FFFFFF" opacity="0.4"/>
+
+  <!-- terminal window -->
+  <rect x="118" y="168" width="560" height="380" rx="28" fill="#191F28" opacity="0.12"/>
+  <rect x="100" y="150" width="560" height="380" rx="28" fill="#191F28"/>
+  <circle cx="140" cy="188" r="9" fill="#F04452"/>
+  <circle cx="170" cy="188" r="9" fill="#F5B841"/>
+  <circle cx="200" cy="188" r="9" fill="#3FB950"/>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="24">
+    <text x="140" y="262" fill="#3FB950">$</text>
+    <text x="168" y="262" fill="#EAF3FF">ssh-keygen -t</text>
+    <text x="168" y="300" fill="#7FB3FF">mldsa44-ed25519</text>
+    <text x="140" y="360" fill="#3FB950">$</text>
+    <text x="168" y="360" fill="#EAF3FF">ssh -T git@…</text>
+    <text x="140" y="410" fill="#8B95A1">kex: mlkem768x25519</text>
+    <text x="140" y="460" fill="#3FB950">Welcome ✓</text>
+  </g>
+
+  <!-- shield with key -->
+  <path d="M884 178 L1044 236 L1044 360 C1044 452 974 510 884 548 C794 510 724 452 724 360 L724 236 Z" fill="#1B64DA" opacity="0.18" transform="translate(14,14)"/>
+  <path d="M884 178 L1044 236 L1044 360 C1044 452 974 510 884 548 C794 510 724 452 724 360 L724 236 Z" fill="#3182F6"/>
+  <path d="M884 214 L1012 260 L1012 360 C1012 432 958 480 884 512 C810 480 756 432 756 360 L756 260 Z" fill="#1B64DA"/>
+  <!-- key -->
+  <circle cx="834" cy="350" r="46" fill="none" stroke="#FFFFFF" stroke-width="22"/>
+  <rect x="872" y="339" width="110" height="22" rx="11" fill="#FFFFFF"/>
+  <rect x="940" y="356" width="20" height="38" rx="8" fill="#FFFFFF"/>
+  <rect x="968" y="356" width="14" height="28" rx="7" fill="#FFFFFF"/>
+
+  <!-- chips -->
+  <rect x="736" y="88" width="230" height="58" rx="29" fill="#FFFFFF"/>
+  <text x="851" y="126" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="24" fill="#191F28">OpenSSH 10.6+</text>
+  <rect x="800" y="572" width="300" height="58" rx="29" fill="#3FB950"/>
+  <text x="950" y="610" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="24" fill="#FFFFFF">ML-DSA + Ed25519</text>
+  <rect x="100" y="572" width="210" height="58" rx="29" fill="#FFFFFF"/>
+  <text x="205" y="610" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="24" fill="#F04452">PQ SSH</text>
+</svg>

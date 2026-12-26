@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/><stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="70" fill="#3182F6" opacity="0.08"/>
+  <circle cx="120" cy="580" r="90" fill="#3182F6" opacity="0.08"/>
+
+  <!-- flow line -->
+  <path d="M330 340 H870" stroke="#1B64DA" stroke-width="6" stroke-dasharray="14 12" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- document (left) -->
+  <rect x="148" y="208" width="200" height="260" rx="22" fill="#191F28" opacity="0.12"/>
+  <rect x="140" y="196" width="200" height="260" rx="22" fill="#FFFFFF"/>
+  <path d="M290 196 h28 a22 22 0 0 1 22 22 v28 z" fill="#D6E8FF"/>
+  <rect x="170" y="240" width="110" height="14" rx="7" fill="#191F28"/>
+  <rect x="170" y="276" width="140" height="10" rx="5" fill="#B0C4DE"/>
+  <rect x="170" y="300" width="125" height="10" rx="5" fill="#B0C4DE"/>
+  <rect x="170" y="324" width="140" height="10" rx="5" fill="#B0C4DE"/>
+  <rect x="170" y="348" width="90" height="10" rx="5" fill="#B0C4DE"/>
+  <rect x="166" y="392" width="120" height="38" rx="19" fill="#F04452"/>
+  <text x="226" y="418" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">대외비</text>
+
+  <!-- shield gate (center) -->
+  <path d="M608 168 L728 210 V330 C728 420 668 478 608 504 C548 478 488 420 488 330 V210 Z" fill="#191F28" opacity="0.12" transform="translate(8 12)"/>
+  <path d="M608 168 L728 210 V330 C728 420 668 478 608 504 C548 478 488 420 488 330 V210 Z" fill="#3182F6"/>
+  <path d="M608 200 L700 232 V330 C700 400 656 448 608 470 C560 448 516 400 516 330 V232 Z" fill="#1B64DA"/>
+  <circle cx="608" cy="320" r="58" fill="#FFFFFF"/>
+  <circle cx="598" cy="310" r="24" fill="none" stroke="#191F28" stroke-width="9"/>
+  <path d="M615 327 L638 350" stroke="#191F28" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- verdict chips (right) -->
+  <rect x="868" y="236" width="220" height="64" rx="32" fill="#191F28" opacity="0.12"/>
+  <rect x="860" y="226" width="220" height="64" rx="32" fill="#FFFFFF"/>
+  <circle cx="900" cy="258" r="20" fill="#3FB950"/>
+  <path d="M890 258 l7 7 l13 -14" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="934" y="267" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#191F28">allow</text>
+
+  <rect x="868" y="336" width="220" height="64" rx="32" fill="#191F28" opacity="0.12"/>
+  <rect x="860" y="326" width="220" height="64" rx="32" fill="#FFFFFF"/>
+  <circle cx="900" cy="358" r="20" fill="#F04452"/>
+  <path d="M892 350 l16 16 M908 350 l-16 16" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <text x="934" y="367" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#191F28">deny</text>
+
+  <!-- code chips -->
+  <rect x="470" y="548" width="276" height="52" rx="26" fill="#191F28"/>
+  <text x="608" y="582" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#EAF3FF" text-anchor="middle">HTTPS POST</text>
+  <rect x="860" y="440" width="220" height="48" rx="24" fill="#1B64DA"/>
+  <text x="970" y="472" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#FFFFFF" text-anchor="middle">≤ 30 MB</text>
+  <rect x="140" y="92" width="250" height="52" rx="26" fill="#191F28"/>
+  <text x="265" y="126" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#EAF3FF" text-anchor="middle">before store</text>
+</svg>

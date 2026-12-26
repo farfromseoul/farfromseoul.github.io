@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="150" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="120" cy="590" r="120" fill="#FFFFFF" opacity="0.35"/>
+
+  <!-- lab report clipboard -->
+  <rect x="168" y="138" width="360" height="440" rx="32" fill="#191F28" opacity="0.08"/>
+  <rect x="150" y="120" width="360" height="440" rx="32" fill="#FFFFFF"/>
+  <rect x="260" y="96" width="140" height="52" rx="18" fill="#1B64DA"/>
+  <rect x="290" y="110" width="80" height="20" rx="10" fill="#EAF3FF"/>
+  <text x="190" y="200" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#191F28">LAB RESULT</text>
+  <!-- rows -->
+  <rect x="190" y="232" width="150" height="16" rx="8" fill="#D6E8FF"/>
+  <rect x="380" y="226" width="90" height="28" rx="14" fill="#3FB950"/>
+  <text x="425" y="246" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">OK</text>
+  <rect x="190" y="282" width="120" height="16" rx="8" fill="#D6E8FF"/>
+  <rect x="380" y="276" width="90" height="28" rx="14" fill="#F04452"/>
+  <text x="425" y="296" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">HIGH</text>
+  <rect x="190" y="332" width="170" height="16" rx="8" fill="#D6E8FF"/>
+  <rect x="380" y="326" width="90" height="28" rx="14" fill="#3FB950"/>
+  <text x="425" y="346" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">OK</text>
+  <!-- trend chart -->
+  <rect x="190" y="384" width="280" height="140" rx="18" fill="#EAF3FF"/>
+  <polyline points="214,494 276,462 338,476 400,428 446,410" fill="none" stroke="#3182F6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="446" cy="410" r="10" fill="#1B64DA"/>
+
+  <!-- test tube -->
+  <g transform="rotate(18 560 420)">
+    <rect x="548" y="318" width="64" height="240" rx="32" fill="#191F28" opacity="0.08"/>
+    <rect x="536" y="306" width="64" height="240" rx="32" fill="#FFFFFF" stroke="#1B64DA" stroke-width="6"/>
+    <path d="M542 430 H594 V514 A26 26 0 0 1 542 514 Z" fill="#F04452"/>
+    <rect x="526" y="292" width="84" height="26" rx="13" fill="#1B64DA"/>
+  </g>
+
+  <!-- chat bubble with link -->
+  <rect x="716" y="166" width="380" height="200" rx="40" fill="#191F28" opacity="0.08"/>
+  <rect x="700" y="150" width="380" height="200" rx="40" fill="#3182F6"/>
+  <path d="M760 340 L740 400 L810 346 Z" fill="#3182F6"/>
+  <rect x="740" y="196" width="220" height="20" rx="10" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="740" y="236" width="280" height="20" rx="10" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="740" y="276" width="170" height="44" rx="22" fill="#FFFFFF"/>
+  <text x="825" y="306" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#1B64DA">BOOK ↗</text>
+
+  <!-- privacy panel: lock + toggle -->
+  <rect x="716" y="436" width="380" height="150" rx="32" fill="#191F28" opacity="0.08"/>
+  <rect x="700" y="420" width="380" height="150" rx="32" fill="#FFFFFF"/>
+  <!-- lock -->
+  <path d="M752 478 V462 A26 26 0 0 1 804 462 V478" fill="none" stroke="#191F28" stroke-width="9" stroke-linecap="round"/>
+  <rect x="738" y="476" width="80" height="62" rx="14" fill="#191F28"/>
+  <circle cx="778" cy="503" r="8" fill="#3FB950"/>
+  <!-- toggle -->
+  <text x="846" y="470" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#191F28">train: ?</text>
+  <rect x="846" y="490" width="96" height="48" rx="24" fill="#D6E8FF"/>
+  <circle cx="870" cy="514" r="18" fill="#1B64DA"/>
+  <rect x="962" y="494" width="92" height="40" rx="20" fill="#EAF3FF"/>
+  <text x="1008" y="521" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" fill="#1B64DA">30d</text>
+</svg>

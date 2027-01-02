@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/><stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="90" r="140" fill="#3182F6" opacity="0.08"/>
+  <circle cx="120" cy="600" r="170" fill="#1B64DA" opacity="0.07"/>
+
+  <!-- server -->
+  <rect x="198" y="168" width="340" height="400" rx="34" fill="#191F28" opacity="0.12"/>
+  <rect x="186" y="152" width="340" height="400" rx="34" fill="#191F28"/>
+  <g>
+    <rect x="216" y="188" width="280" height="96" rx="18" fill="#2B3440"/>
+    <rect x="216" y="304" width="280" height="96" rx="18" fill="#2B3440"/>
+    <rect x="216" y="420" width="280" height="96" rx="18" fill="#2B3440"/>
+    <circle cx="252" cy="236" r="12" fill="#3FB950"/>
+    <circle cx="252" cy="352" r="12" fill="#3FB950"/>
+    <circle cx="252" cy="468" r="12" fill="#F04452"/>
+    <rect x="284" y="226" width="180" height="20" rx="10" fill="#3182F6" opacity="0.7"/>
+    <rect x="284" y="342" width="140" height="20" rx="10" fill="#3182F6" opacity="0.7"/>
+    <rect x="284" y="458" width="180" height="20" rx="10" fill="#F04452" opacity="0.75"/>
+  </g>
+
+  <!-- video conference bubble -->
+  <rect x="452" y="88" width="250" height="160" rx="36" fill="#1B64DA" opacity="0.18" transform="translate(10,12)"/>
+  <rect x="452" y="88" width="250" height="160" rx="36" fill="#3182F6"/>
+  <rect x="496" y="128" width="110" height="80" rx="18" fill="#FFFFFF"/>
+  <path d="M616 152 L662 128 L662 208 L616 184 Z" fill="#FFFFFF"/>
+  <circle cx="551" cy="160" r="16" fill="#3182F6"/>
+  <rect x="527" y="182" width="48" height="16" rx="8" fill="#3182F6"/>
+
+  <!-- warning badge on server -->
+  <circle cx="530" cy="540" r="62" fill="#191F28" opacity="0.12"/>
+  <circle cx="522" cy="530" r="62" fill="#F04452"/>
+  <rect x="514" y="492" width="16" height="48" rx="8" fill="#FFFFFF"/>
+  <circle cx="522" cy="560" r="9" fill="#FFFFFF"/>
+
+  <!-- timeline -->
+  <g font-family="DejaVu Sans Mono, monospace" font-weight="bold">
+    <rect x="708" y="300" width="400" height="250" rx="30" fill="#191F28" opacity="0.1" transform="translate(10,12)"/>
+    <rect x="708" y="300" width="400" height="250" rx="30" fill="#FFFFFF"/>
+    <line x1="760" y1="350" x2="760" y2="500" stroke="#D6E8FF" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="760" cy="350" r="14" fill="#3182F6"/>
+    <circle cx="760" cy="425" r="14" fill="#1B64DA"/>
+    <circle cx="760" cy="500" r="14" fill="#F04452"/>
+    <text x="796" y="360" font-size="30" fill="#191F28">0m  auth bypass</text>
+    <text x="796" y="435" font-size="30" fill="#191F28">12m web shell</text>
+    <text x="796" y="510" font-size="30" fill="#F04452">30m root</text>
+  </g>
+
+  <!-- chips -->
+  <g font-family="DejaVu Sans Mono, monospace" font-weight="bold">
+    <rect x="740" y="120" width="230" height="64" rx="32" fill="#F04452"/>
+    <text x="855" y="163" font-size="30" fill="#FFFFFF" text-anchor="middle">CVSS 10.0</text>
+    <rect x="740" y="204" width="170" height="64" rx="32" fill="#191F28"/>
+    <text x="825" y="247" font-size="30" fill="#FFFFFF" text-anchor="middle">KEV</text>
+    <rect x="928" y="204" width="170" height="64" rx="32" fill="#3FB950"/>
+    <text x="1013" y="247" font-size="30" fill="#FFFFFF" text-anchor="middle">PATCH</text>
+  </g>
+</svg>

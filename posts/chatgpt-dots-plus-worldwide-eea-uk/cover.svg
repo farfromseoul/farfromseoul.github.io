@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+    <linearGradient id="globe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3182F6"/>
+      <stop offset="1" stop-color="#1B64DA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="90" r="120" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="110" cy="610" r="150" fill="#FFFFFF" opacity="0.3"/>
+
+  <!-- globe -->
+  <circle cx="450" cy="360" r="200" fill="#191F28" opacity="0.08" transform="translate(10,14)"/>
+  <circle cx="450" cy="360" r="200" fill="url(#globe)"/>
+  <ellipse cx="450" cy="360" rx="200" ry="70" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.45"/>
+  <ellipse cx="450" cy="360" rx="80" ry="200" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.45"/>
+  <line x1="250" y1="360" x2="650" y2="360" stroke="#FFFFFF" stroke-width="6" opacity="0.45"/>
+  <line x1="450" y1="160" x2="450" y2="560" stroke="#FFFFFF" stroke-width="6" opacity="0.45"/>
+
+  <!-- dots on globe -->
+  <circle cx="370" cy="270" r="22" fill="#FFFFFF"/>
+  <circle cx="370" cy="270" r="9" fill="#3FB950"/>
+  <circle cx="540" cy="300" r="22" fill="#FFFFFF"/>
+  <circle cx="540" cy="300" r="9" fill="#3FB950"/>
+  <circle cx="500" cy="450" r="22" fill="#FFFFFF"/>
+  <circle cx="500" cy="450" r="9" fill="#3FB950"/>
+  <circle cx="340" cy="420" r="22" fill="#FFFFFF"/>
+  <circle cx="340" cy="420" r="9" fill="#F04452"/>
+
+  <!-- agent bubble card -->
+  <rect x="712" y="164" width="380" height="250" rx="34" fill="#191F28" opacity="0.08"/>
+  <rect x="700" y="150" width="380" height="250" rx="34" fill="#FFFFFF"/>
+  <circle cx="770" cy="220" r="34" fill="#3182F6"/>
+  <circle cx="758" cy="214" r="6" fill="#FFFFFF"/>
+  <circle cx="782" cy="214" r="6" fill="#FFFFFF"/>
+  <path d="M756 230 Q770 242 784 230" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <rect x="822" y="198" width="210" height="18" rx="9" fill="#D6E8FF"/>
+  <rect x="822" y="228" width="150" height="18" rx="9" fill="#EAF3FF"/>
+  <!-- task rows -->
+  <rect x="736" y="282" width="308" height="40" rx="20" fill="#EAF3FF"/>
+  <circle cx="760" cy="302" r="12" fill="#3FB950"/>
+  <path d="M754 302 l5 5 l9 -10" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="786" y="294" width="180" height="16" rx="8" fill="#B9D4FB"/>
+  <rect x="736" y="334" width="308" height="40" rx="20" fill="#EAF3FF"/>
+  <circle cx="760" cy="354" r="12" fill="#3182F6"/>
+  <circle cx="760" cy="354" r="4" fill="#FFFFFF"/>
+  <rect x="786" y="346" width="130" height="16" rx="8" fill="#B9D4FB"/>
+
+  <!-- chips -->
+  <rect x="712" y="452" width="200" height="74" rx="37" fill="#191F28" opacity="0.08"/>
+  <rect x="704" y="444" width="200" height="74" rx="37" fill="#191F28"/>
+  <text x="804" y="493" font-family="DejaVu Sans Mono, monospace" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">$20 Plus</text>
+
+  <rect x="938" y="452" width="160" height="74" rx="37" fill="#191F28" opacity="0.08"/>
+  <rect x="930" y="444" width="160" height="74" rx="37" fill="#3182F6"/>
+  <text x="1010" y="493" font-family="DejaVu Sans Mono, monospace" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">EU·UK</text>
+
+  <rect x="712" y="552" width="250" height="64" rx="32" fill="#191F28" opacity="0.08"/>
+  <rect x="704" y="544" width="250" height="64" rx="32" fill="#FFFFFF"/>
+  <circle cx="738" cy="576" r="12" fill="#F04452"/>
+  <text x="760" y="587" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="700" fill="#191F28">01-14 bill</text>
+
+  <!-- small lock -->
+  <rect x="210" y="122" width="96" height="80" rx="18" fill="#191F28" opacity="0.08" transform="translate(6,8)"/>
+  <path d="M232 122 v-20 a26 26 0 0 1 52 0 v20" stroke="#191F28" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <rect x="210" y="122" width="96" height="80" rx="18" fill="#191F28"/>
+  <circle cx="258" cy="156" r="10" fill="#3FB950"/>
+  <rect x="254" y="160" width="8" height="22" rx="4" fill="#3FB950"/>
+</svg>

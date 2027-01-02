@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="140" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="120" cy="590" r="120" fill="#FFFFFF" opacity="0.45"/>
+
+  <!-- flow line client -> proxy -> origin -->
+  <path d="M250 360 H470" stroke="#3182F6" stroke-width="10" stroke-linecap="round" stroke-dasharray="4 22"/>
+  <path d="M770 360 H950" stroke="#3182F6" stroke-width="10" stroke-linecap="round" stroke-dasharray="4 22"/>
+
+  <!-- client laptop -->
+  <rect x="98" y="300" width="160" height="110" rx="16" fill="#191F28" opacity="0.12" transform="translate(8 10)"/>
+  <rect x="98" y="300" width="160" height="110" rx="16" fill="#191F28"/>
+  <rect x="112" y="314" width="132" height="82" rx="8" fill="#3182F6"/>
+  <rect x="80" y="410" width="196" height="18" rx="9" fill="#1B64DA"/>
+
+  <!-- proxy server stack -->
+  <rect x="480" y="190" width="290" height="340" rx="30" fill="#191F28" opacity="0.12" transform="translate(12 14)"/>
+  <rect x="480" y="190" width="290" height="340" rx="30" fill="#FFFFFF"/>
+  <rect x="510" y="222" width="230" height="76" rx="16" fill="#3182F6"/>
+  <rect x="510" y="322" width="230" height="76" rx="16" fill="#1B64DA"/>
+  <rect x="510" y="422" width="230" height="76" rx="16" fill="#191F28"/>
+  <circle cx="540" cy="260" r="10" fill="#3FB950"/>
+  <circle cx="540" cy="360" r="10" fill="#3FB950"/>
+  <circle cx="540" cy="460" r="10" fill="#F04452"/>
+  <rect x="570" y="252" width="140" height="16" rx="8" fill="#FFFFFF" opacity="0.7"/>
+  <rect x="570" y="352" width="110" height="16" rx="8" fill="#FFFFFF" opacity="0.7"/>
+  <rect x="570" y="452" width="150" height="16" rx="8" fill="#FFFFFF" opacity="0.5"/>
+
+  <!-- smuggled envelopes (outer + hidden inner) -->
+  <g transform="translate(300 200) rotate(-8)">
+    <rect x="6" y="10" width="150" height="100" rx="14" fill="#191F28" opacity="0.12"/>
+    <rect x="0" y="0" width="150" height="100" rx="14" fill="#FFFFFF" stroke="#3182F6" stroke-width="6"/>
+    <path d="M6 8 L75 58 L144 8" fill="none" stroke="#3182F6" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(350 160) rotate(-8)">
+    <rect x="0" y="0" width="96" height="66" rx="10" fill="#F04452"/>
+    <path d="M5 6 L48 38 L91 6" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- origin server -->
+  <rect x="950" y="270" width="150" height="190" rx="24" fill="#191F28" opacity="0.12" transform="translate(8 10)"/>
+  <rect x="950" y="270" width="150" height="190" rx="24" fill="#1B64DA"/>
+  <rect x="975" y="300" width="100" height="18" rx="9" fill="#FFFFFF" opacity="0.8"/>
+  <rect x="975" y="336" width="80" height="18" rx="9" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="975" y="372" width="100" height="18" rx="9" fill="#FFFFFF" opacity="0.6"/>
+
+  <!-- broken shield / ACL -->
+  <g transform="translate(820 150)">
+    <path d="M60 8 L112 26 V70 C112 104 88 126 60 138 C32 126 8 104 8 70 V26 Z" fill="#191F28" opacity="0.12" transform="translate(6 8)"/>
+    <path d="M60 8 L112 26 V70 C112 104 88 126 60 138 C32 126 8 104 8 70 V26 Z" fill="#F04452"/>
+    <path d="M62 30 L50 66 L70 76 L56 116" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- chips -->
+  <g font-family="DejaVu Sans Mono, monospace" font-weight="bold">
+    <rect x="70" y="80" width="250" height="62" rx="31" fill="#191F28"/>
+    <text x="195" y="121" font-size="30" fill="#FFFFFF" text-anchor="middle">39 CVEs</text>
+    <rect x="345" y="80" width="230" height="62" rx="31" fill="#F04452"/>
+    <text x="460" y="121" font-size="30" fill="#FFFFFF" text-anchor="middle">CVSS 10.0</text>
+    <rect x="70" y="545" width="430" height="62" rx="31" fill="#FFFFFF"/>
+    <text x="285" y="586" font-size="26" fill="#191F28" text-anchor="middle">TE: chunked ×2</text>
+    <rect x="700" y="560" width="420" height="62" rx="31" fill="#3FB950"/>
+    <text x="910" y="601" font-size="28" fill="#FFFFFF" text-anchor="middle">9.2.17 / 10.2.2</text>
+  </g>
+</svg>

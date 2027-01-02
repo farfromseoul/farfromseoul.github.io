@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF3FF"/><stop offset="1" stop-color="#D6E8FF"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1090" cy="100" r="140" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="90" cy="610" r="120" fill="#FFFFFF" opacity="0.4"/>
+  <g font-family="DejaVu Sans Mono, monospace" font-weight="700">
+    <!-- input card -->
+    <rect x="80" y="174" width="300" height="270" rx="30" fill="#191F28" opacity="0.12"/>
+    <rect x="70" y="160" width="300" height="270" rx="30" fill="#FFFFFF"/>
+    <text x="104" y="226" font-size="44" fill="#3182F6">{</text>
+    <text x="126" y="284" font-size="28" fill="#191F28">"admin":</text>
+    <rect x="126" y="308" width="136" height="48" rx="24" fill="#3FB950"/>
+    <text x="194" y="341" font-size="26" fill="#FFFFFF" text-anchor="middle">false</text>
+    <text x="104" y="406" font-size="44" fill="#3182F6">}</text>
+    <!-- arrows -->
+    <g stroke="#1B64DA" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M392 296 h44 m-18 -18 l18 18 l-18 18"/>
+      <path d="M764 296 h44 m-18 -18 l18 18 l-18 18"/>
+    </g>
+    <!-- cache cabinet -->
+    <rect x="466" y="134" width="280" height="350" rx="34" fill="#191F28" opacity="0.14"/>
+    <rect x="456" y="120" width="280" height="350" rx="34" fill="#3182F6"/>
+    <rect x="484" y="148" width="224" height="84" rx="18" fill="#1B64DA"/>
+    <rect x="484" y="358" width="224" height="84" rx="18" fill="#1B64DA"/>
+    <rect x="484" y="253" width="224" height="84" rx="18" fill="#FFFFFF"/>
+    <rect x="570" y="184" width="52" height="12" rx="6" fill="#EAF3FF"/>
+    <rect x="570" y="394" width="52" height="12" rx="6" fill="#EAF3FF"/>
+    <text x="596" y="305" font-size="28" fill="#F04452" text-anchor="middle">key = key?</text>
+    <!-- output card -->
+    <rect x="840" y="174" width="300" height="270" rx="30" fill="#191F28" opacity="0.12"/>
+    <rect x="830" y="160" width="300" height="270" rx="30" fill="#191F28"/>
+    <text x="864" y="226" font-size="44" fill="#8EC1FF">{</text>
+    <text x="886" y="284" font-size="28" fill="#FFFFFF">"admin":</text>
+    <rect x="886" y="308" width="120" height="48" rx="24" fill="#F04452"/>
+    <text x="946" y="341" font-size="26" fill="#FFFFFF" text-anchor="middle">true</text>
+    <text x="864" y="406" font-size="44" fill="#8EC1FF">}</text>
+    <!-- chips -->
+    <rect x="150" y="540" width="280" height="60" rx="30" fill="#191F28"/>
+    <text x="290" y="579" font-size="26" fill="#FFFFFF" text-anchor="middle">orjson 3.13.0</text>
+    <rect x="456" y="540" width="280" height="60" rx="30" fill="#FFFFFF"/>
+    <text x="596" y="579" font-size="26" fill="#F04452" text-anchor="middle">patch: none</text>
+    <rect x="762" y="540" width="290" height="60" rx="30" fill="#3FB950"/>
+    <text x="907" y="579" font-size="26" fill="#FFFFFF" text-anchor="middle">import json</text>
+  </g>
+</svg>

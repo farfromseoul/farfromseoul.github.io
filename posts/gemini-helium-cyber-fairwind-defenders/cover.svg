@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5A9BFF"/>
+      <stop offset="1" stop-color="#1B64DA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1090" cy="100" r="70" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="120" cy="600" r="90" fill="#FFFFFF" opacity="0.45"/>
+
+  <!-- shield shadow + shield -->
+  <path d="M342 112 L522 172 L522 330 C522 450 440 530 342 572 C244 530 162 450 162 330 L162 172 Z" fill="#191F28" opacity="0.08"/>
+  <path d="M330 100 L510 160 L510 318 C510 438 428 518 330 560 C232 518 150 438 150 318 L150 160 Z" fill="url(#sh)"/>
+  <path d="M330 140 L470 188 L470 318 C470 410 410 474 330 512 Z" fill="#FFFFFF" opacity="0.12"/>
+  <!-- check mark -->
+  <path d="M250 330 L310 390 L420 270" stroke="#FFFFFF" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- He badge -->
+  <circle cx="470" cy="170" r="48" fill="#191F28"/>
+  <text x="470" y="186" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF">He</text>
+  <!-- bug chip patched -->
+  <rect x="96" y="470" width="150" height="62" rx="31" fill="#FFFFFF"/>
+  <circle cx="132" cy="501" r="16" fill="#F04452"/>
+  <text x="160" y="511" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#191F28">CWE</text>
+
+  <!-- benchmark card -->
+  <rect x="608" y="118" width="480" height="210" rx="28" fill="#191F28" opacity="0.08"/>
+  <rect x="600" y="108" width="480" height="210" rx="28" fill="#FFFFFF"/>
+  <text x="635" y="158" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#4E5968">patch Pass@1</text>
+  <text x="635" y="208" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#191F28">cyber</text>
+  <rect x="740" y="188" width="250" height="26" rx="13" fill="#3182F6"/>
+  <text x="1000" y="210" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#191F28">70.5</text>
+  <text x="635" y="268" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#191F28">Neon</text>
+  <rect x="740" y="248" width="251" height="26" rx="13" fill="#8B95A1"/>
+  <text x="1000" y="270" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#191F28">70.7</text>
+
+  <!-- cost + access chips -->
+  <rect x="608" y="368" width="225" height="120" rx="28" fill="#191F28" opacity="0.08"/>
+  <rect x="600" y="358" width="225" height="120" rx="28" fill="#FFFFFF"/>
+  <text x="630" y="400" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#4E5968">cost vs Neon</text>
+  <text x="630" y="455" font-family="DejaVu Sans Mono, monospace" font-size="44" font-weight="700" fill="#3FB950">1/2</text>
+
+  <rect x="863" y="368" width="225" height="120" rx="28" fill="#191F28" opacity="0.08"/>
+  <rect x="855" y="358" width="225" height="120" rx="28" fill="#191F28"/>
+  <!-- lock -->
+  <rect x="885" y="410" width="44" height="38" rx="8" fill="#F04452"/>
+  <path d="M893 410 L893 398 C893 382 921 382 921 398 L921 410" stroke="#F04452" stroke-width="7" fill="none"/>
+  <text x="945" y="420" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#FFFFFF">approved</text>
+  <text x="945" y="450" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#FFFFFF">only</text>
+
+  <!-- api chip -->
+  <rect x="600" y="520" width="300" height="62" rx="31" fill="#FFFFFF"/>
+  <text x="630" y="561" font-family="DejaVu Sans Mono, monospace" font-size="26" fill="#1B64DA">POST /api</text>
+  <circle cx="862" cy="551" r="12" fill="#3FB950"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF3FF"/><stop offset="1" stop-color="#D6E8FF"/></linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1090" cy="100" r="72" fill="#FFFFFF" opacity="0.5"/>
+  <circle cx="110" cy="600" r="92" fill="#FFFFFF" opacity="0.45"/>
+
+  <!-- shield -->
+  <ellipse cx="370" cy="590" rx="170" ry="22" fill="#191F28" opacity="0.10"/>
+  <path d="M380 132 L560 192 V352 C560 462 480 532 380 572 C280 532 200 462 200 352 V192 Z" fill="#1B64DA" opacity="0.25" transform="translate(10 12)"/>
+  <path d="M370 120 L550 180 V340 C550 450 470 520 370 560 C270 520 190 450 190 340 V180 Z" fill="#3182F6"/>
+  <path d="M370 120 L550 180 V230 L370 170 L190 230 V180 Z" fill="#FFFFFF" opacity="0.15"/>
+  <!-- chip on shield -->
+  <rect x="285" y="255" width="170" height="170" rx="28" fill="#191F28"/>
+  <g fill="#191F28">
+    <rect x="305" y="232" width="14" height="30" rx="7"/><rect x="340" y="232" width="14" height="30" rx="7"/><rect x="375" y="232" width="14" height="30" rx="7"/><rect x="410" y="232" width="14" height="30" rx="7"/>
+    <rect x="305" y="418" width="14" height="30" rx="7"/><rect x="340" y="418" width="14" height="30" rx="7"/><rect x="375" y="418" width="14" height="30" rx="7"/><rect x="410" y="418" width="14" height="30" rx="7"/>
+  </g>
+  <text x="370" y="325" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="bold" fill="#3FB950" text-anchor="middle">0101</text>
+  <text x="370" y="362" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1100</text>
+  <text x="370" y="399" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="bold" fill="#F04452" text-anchor="middle">0x7F</text>
+
+  <!-- magnifier scanning -->
+  <circle cx="540" cy="455" r="62" fill="#191F28" opacity="0.10" transform="translate(8 10)"/>
+  <circle cx="540" cy="455" r="62" fill="#FFFFFF" stroke="#191F28" stroke-width="16"/>
+  <rect x="580" y="500" width="26" height="90" rx="13" fill="#191F28" transform="rotate(-45 593 545)"/>
+  <rect x="512" y="440" width="56" height="12" rx="6" fill="#3182F6"/>
+  <rect x="512" y="460" width="36" height="12" rx="6" fill="#F04452"/>
+
+  <!-- benchmark card -->
+  <rect x="710" y="190" width="380" height="300" rx="36" fill="#191F28" opacity="0.10" transform="translate(10 12)"/>
+  <rect x="710" y="190" width="380" height="300" rx="36" fill="#FFFFFF"/>
+  <rect x="750" y="228" width="150" height="34" rx="17" fill="#EAF3FF"/>
+  <text x="825" y="252" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#1B64DA" text-anchor="middle">bench</text>
+  <rect x="750" y="290" width="270" height="34" rx="17" fill="#3182F6"/>
+  <rect x="750" y="346" width="206" height="34" rx="17" fill="#B7D3FA"/>
+  <rect x="750" y="402" width="118" height="34" rx="17" fill="#D6E8FF"/>
+  <text x="1035" y="316" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#191F28">A</text>
+  <text x="972" y="372" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#191F28">B</text>
+  <text x="884" y="428" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#191F28">C</text>
+
+  <!-- chips -->
+  <rect x="640" y="100" width="210" height="56" rx="28" fill="#191F28"/>
+  <text x="745" y="137" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="bold" fill="#FFFFFF" text-anchor="middle">patch()</text>
+  <rect x="740" y="545" width="220" height="56" rx="28" fill="#F04452"/>
+  <text x="850" y="582" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="bold" fill="#FFFFFF" text-anchor="middle">vetted only</text>
+  <circle cx="1040" cy="572" r="36" fill="#3FB950"/>
+  <path d="M1022 572 l12 13 l24 -26" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

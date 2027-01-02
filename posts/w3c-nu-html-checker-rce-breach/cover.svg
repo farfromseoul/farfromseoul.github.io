@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/><stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1060" cy="110" r="90" fill="#3182F6" opacity="0.08"/>
+  <circle cx="140" cy="590" r="120" fill="#3182F6" opacity="0.08"/>
+
+  <!-- document/validator window -->
+  <rect x="200" y="132" width="520" height="420" rx="32" fill="#191F28" opacity="0.12"/>
+  <rect x="186" y="116" width="520" height="420" rx="32" fill="#FFFFFF"/>
+  <rect x="186" y="116" width="520" height="70" rx="32" fill="#3182F6"/>
+  <rect x="186" y="150" width="520" height="36" fill="#3182F6"/>
+  <circle cx="226" cy="151" r="10" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="258" cy="151" r="10" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="290" cy="151" r="10" fill="#FFFFFF" opacity="0.4"/>
+  <text x="330" y="160" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="bold" fill="#FFFFFF">&lt;/&gt; HTML check</text>
+
+  <!-- code lines -->
+  <rect x="226" y="222" width="70" height="18" rx="9" fill="#1B64DA"/>
+  <rect x="306" y="222" width="190" height="18" rx="9" fill="#D6E8FF"/>
+  <rect x="250" y="262" width="120" height="18" rx="9" fill="#3FB950"/>
+  <rect x="380" y="262" width="150" height="18" rx="9" fill="#D6E8FF"/>
+  <rect x="250" y="302" width="90" height="18" rx="9" fill="#1B64DA"/>
+  <rect x="350" y="302" width="210" height="18" rx="9" fill="#D6E8FF"/>
+  <!-- malicious schema line -->
+  <rect x="236" y="334" width="420" height="56" rx="16" fill="#F04452" opacity="0.12"/>
+  <text x="256" y="371" font-family="DejaVu Sans Mono, monospace" font-size="24" fill="#F04452" font-weight="bold">schema=data:…exec()</text>
+  <rect x="226" y="414" width="70" height="18" rx="9" fill="#1B64DA"/>
+  <rect x="306" y="414" width="160" height="18" rx="9" fill="#D6E8FF"/>
+  <rect x="250" y="454" width="240" height="18" rx="9" fill="#D6E8FF"/>
+
+  <!-- big check badge cracked -->
+  <circle cx="830" cy="262" r="118" fill="#191F28" opacity="0.10" transform="translate(12,14)"/>
+  <circle cx="830" cy="262" r="118" fill="#3FB950"/>
+  <path d="M772 264 L815 307 L895 220" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M900 160 L860 230 L888 246 L842 330" fill="none" stroke="#F04452" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- chips -->
+  <rect x="756" y="420" width="250" height="62" rx="31" fill="#F04452"/>
+  <text x="881" y="461" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">CVSS 9.8</text>
+  <rect x="756" y="500" width="250" height="62" rx="31" fill="#191F28"/>
+  <text x="881" y="541" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="bold" fill="#FFFFFF">→ 26.12.22</text>
+  <rect x="1030" y="300" width="120" height="56" rx="28" fill="#FFFFFF"/>
+  <text x="1090" y="337" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#1B64DA">32h</text>
+</svg>

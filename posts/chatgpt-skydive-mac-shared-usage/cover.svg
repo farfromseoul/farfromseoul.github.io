@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF3FF"/><stop offset="1" stop-color="#D6E8FF"/></linearGradient>
+    <clipPath id="can"><path d="M410 250 A190 180 0 0 1 790 250 Q758 222 727 250 Q695 222 663 250 Q632 222 600 250 Q568 222 537 250 Q505 222 473 250 Q442 222 410 250Z"/></clipPath>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="150" fill="#3182F6" opacity="0.08"/>
+  <circle cx="110" cy="590" r="170" fill="#1B64DA" opacity="0.07"/>
+  <g fill="#FFFFFF" opacity="0.9">
+    <rect x="110" y="190" width="200" height="56" rx="28"/><circle cx="185" cy="188" r="42"/><circle cx="235" cy="196" r="32"/>
+    <rect x="900" y="250" width="190" height="52" rx="26"/><circle cx="975" cy="248" r="38"/><circle cx="1022" cy="256" r="28"/>
+  </g>
+  <!-- laptop -->
+  <rect x="292" y="392" width="640" height="212" rx="28" fill="#191F28" opacity="0.10"/>
+  <rect x="280" y="380" width="640" height="230" rx="28" fill="#191F28"/>
+  <rect x="300" y="400" width="600" height="210" rx="14" fill="#FFFFFF"/>
+  <rect x="300" y="400" width="600" height="34" rx="14" fill="#D6E8FF"/>
+  <circle cx="324" cy="417" r="7" fill="#F04452"/><circle cx="346" cy="417" r="7" fill="#FFC542"/><circle cx="368" cy="417" r="7" fill="#3FB950"/>
+  <rect x="326" y="456" width="150" height="16" rx="8" fill="#D6E8FF"/><rect x="326" y="486" width="110" height="16" rx="8" fill="#D6E8FF"/><rect x="326" y="516" width="134" height="16" rx="8" fill="#D6E8FF"/>
+  <rect x="520" y="520" width="160" height="56" rx="28" fill="#3182F6"/>
+  <text x="600" y="557" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="26" fill="#FFFFFF">click</text>
+  <g fill="#3182F6"><rect x="740" y="500" width="12" height="36" rx="6"/><rect x="762" y="484" width="12" height="68" rx="6"/><rect x="784" y="470" width="12" height="96" rx="6"/><rect x="806" y="488" width="12" height="60" rx="6"/><rect x="828" y="502" width="12" height="32" rx="6"/></g>
+  <rect x="220" y="604" width="760" height="30" rx="15" fill="#1B64DA"/>
+  <!-- parachute -->
+  <g stroke="#191F28" stroke-width="4" fill="none" stroke-linecap="round"><path d="M412 248 L588 372M537 248 L594 372M663 248 L606 372M788 248 L612 372"/></g>
+  <g clip-path="url(#can)"><rect x="400" y="60" width="400" height="200" fill="#3182F6"/><path d="M537 260 Q545 120 600 66 Q655 120 663 260Z" fill="#FFFFFF"/><path d="M400 260 Q430 110 600 66 Q490 130 473 260Z" fill="#1B64DA"/><path d="M800 260 Q770 110 600 66 Q710 130 727 260Z" fill="#1B64DA"/></g>
+  <!-- cursor -->
+  <path d="M578 366 L578 486 L606 460 L625 502 L647 492 L628 451 L666 449 Z" fill="#191F28" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+  <!-- chips -->
+  <g text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="28" fill="#FFFFFF">
+    <rect x="72" y="300" width="190" height="62" rx="31" fill="#191F28"/><text x="167" y="341">11m → 2m</text>
+    <rect x="950" y="352" width="170" height="62" rx="31" fill="#F04452"/><text x="1035" y="393">5h/week</text>
+    <rect x="950" y="440" width="170" height="62" rx="31" fill="#3FB950"/><text x="1035" y="481">Esc Esc</text>
+  </g>
+</svg>

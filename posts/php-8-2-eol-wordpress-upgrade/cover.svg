@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="150" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="120" cy="600" r="120" fill="#FFFFFF" opacity="0.4"/>
+
+  <!-- Calendar -->
+  <rect x="128" y="160" width="340" height="360" rx="36" fill="#191F28" opacity="0.12"/>
+  <rect x="114" y="144" width="340" height="360" rx="36" fill="#FFFFFF"/>
+  <path d="M114 180 a36 36 0 0 1 36 -36 h268 a36 36 0 0 1 36 36 v54 h-340 z" fill="#F04452"/>
+  <rect x="184" y="118" width="22" height="58" rx="11" fill="#191F28"/>
+  <rect x="362" y="118" width="22" height="58" rx="11" fill="#191F28"/>
+  <text x="284" y="218" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="middle">DEC</text>
+  <text x="284" y="400" font-family="DejaVu Sans, sans-serif" font-size="150" font-weight="700" fill="#191F28" text-anchor="middle">31</text>
+  <rect x="196" y="438" width="176" height="40" rx="20" fill="#EAF3FF"/>
+  <text x="284" y="466" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#1B64DA" text-anchor="middle">2026</text>
+
+  <!-- Server -->
+  <rect x="664" y="196" width="400" height="320" rx="34" fill="#191F28" opacity="0.12"/>
+  <rect x="650" y="180" width="400" height="320" rx="34" fill="#3182F6"/>
+  <rect x="682" y="214" width="336" height="76" rx="20" fill="#1B64DA"/>
+  <rect x="682" y="306" width="336" height="76" rx="20" fill="#1B64DA"/>
+  <rect x="682" y="398" width="336" height="76" rx="20" fill="#1B64DA"/>
+  <circle cx="722" cy="252" r="11" fill="#3FB950"/>
+  <circle cx="722" cy="344" r="11" fill="#3FB950"/>
+  <circle cx="722" cy="436" r="11" fill="#F04452"/>
+  <rect x="756" y="244" width="200" height="16" rx="8" fill="#EAF3FF" opacity="0.6"/>
+  <rect x="756" y="336" width="160" height="16" rx="8" fill="#EAF3FF" opacity="0.6"/>
+  <rect x="756" y="428" width="220" height="16" rx="8" fill="#EAF3FF" opacity="0.6"/>
+
+  <!-- Version chips -->
+  <rect x="566" y="104" width="196" height="64" rx="32" fill="#191F28" opacity="0.12"/>
+  <rect x="558" y="94" width="196" height="64" rx="32" fill="#FFFFFF"/>
+  <text x="656" y="137" font-family="DejaVu Sans Mono, monospace" font-size="30" font-weight="700" fill="#F04452" text-anchor="middle">PHP 8.2</text>
+  <line x1="580" y1="126" x2="732" y2="126" stroke="#F04452" stroke-width="5" stroke-linecap="round"/>
+
+  <path d="M770 126 h88" stroke="#191F28" stroke-width="8" stroke-linecap="round"/>
+  <path d="M846 108 l22 18 l-22 18" fill="none" stroke="#191F28" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="892" y="104" width="196" height="64" rx="32" fill="#191F28" opacity="0.12"/>
+  <rect x="884" y="94" width="196" height="64" rx="32" fill="#3FB950"/>
+  <text x="982" y="137" font-family="DejaVu Sans Mono, monospace" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">PHP 8.4</text>
+
+  <!-- Bottom chip -->
+  <rect x="658" y="548" width="400" height="60" rx="30" fill="#FFFFFF"/>
+  <text x="858" y="587" font-family="DejaVu Sans Mono, monospace" font-size="26" fill="#191F28" text-anchor="middle">$ php -v  →  8.4.x</text>
+</svg>

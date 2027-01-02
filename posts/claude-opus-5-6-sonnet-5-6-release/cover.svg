@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="150" fill="#3182F6" opacity="0.08"/>
+  <circle cx="120" cy="590" r="170" fill="#3182F6" opacity="0.07"/>
+
+  <!-- Bar chart card -->
+  <rect x="128" y="148" width="520" height="400" rx="36" fill="#191F28" opacity="0.10"/>
+  <rect x="116" y="134" width="520" height="400" rx="36" fill="#FFFFFF"/>
+  <rect x="156" y="170" width="150" height="34" rx="17" fill="#EAF3FF"/>
+  <text x="231" y="194" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#1B64DA" text-anchor="middle">benchmark</text>
+  <line x1="166" y1="480" x2="590" y2="480" stroke="#D6E8FF" stroke-width="4" stroke-linecap="round"/>
+  <rect x="186" y="360" width="70" height="120" rx="14" fill="#B8D4FB"/>
+  <rect x="286" y="330" width="70" height="150" rx="14" fill="#7FB0F8"/>
+  <rect x="386" y="290" width="70" height="190" rx="14" fill="#3182F6"/>
+  <rect x="486" y="236" width="70" height="244" rx="14" fill="#1B64DA"/>
+  <text x="521" y="275" fill-opacity="1" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">5.6</text>
+  <path d="M206 344 L316 312 L416 272 L520 210" fill="none" stroke="#3FB950" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="520" cy="210" r="10" fill="#3FB950"/>
+
+  <!-- Fallback arrow card -->
+  <rect x="722" y="198" width="380" height="170" rx="32" fill="#191F28" opacity="0.10"/>
+  <rect x="710" y="184" width="380" height="170" rx="32" fill="#FFFFFF"/>
+  <rect x="744" y="222" width="120" height="96" rx="24" fill="#1B64DA"/>
+  <text x="804" y="282" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">5.6</text>
+  <rect x="936" y="222" width="120" height="96" rx="24" fill="#EAF3FF" stroke="#3182F6" stroke-width="4"/>
+  <text x="996" y="282" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#1B64DA" text-anchor="middle">5.5</text>
+  <path d="M876 270 L918 270" stroke="#F04452" stroke-width="7" stroke-linecap="round"/>
+  <path d="M906 256 L922 270 L906 284" fill="none" stroke="#F04452" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Chips -->
+  <rect x="722" y="410" width="196" height="58" rx="29" fill="#191F28"/>
+  <text x="820" y="448" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">$4 / $20</text>
+  <rect x="940" y="410" width="150" height="58" rx="29" fill="#3FB950"/>
+  <text x="1015" y="448" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">1M ctx</text>
+  <rect x="722" y="488" width="232" height="58" rx="29" fill="#FFFFFF" stroke="#F04452" stroke-width="4"/>
+  <text x="838" y="526" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#F04452" text-anchor="middle">fallback</text>
+</svg>

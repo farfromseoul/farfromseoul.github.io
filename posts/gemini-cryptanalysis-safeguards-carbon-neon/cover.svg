@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3182F6"/>
+      <stop offset="1" stop-color="#1B64DA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="150" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="120" cy="600" r="170" fill="#FFFFFF" opacity="0.4"/>
+
+  <!-- chat bubble (AI) -->
+  <rect x="118" y="150" width="400" height="250" rx="40" fill="#191F28" opacity="0.10" transform="translate(10,14)"/>
+  <rect x="118" y="150" width="400" height="250" rx="40" fill="#FFFFFF"/>
+  <path d="M190 400 L170 460 L250 400 Z" fill="#FFFFFF"/>
+  <circle cx="178" cy="206" r="22" fill="#3182F6"/>
+  <circle cx="169" cy="206" r="4" fill="#FFFFFF"/><circle cx="178" cy="206" r="4" fill="#FFFFFF"/><circle cx="187" cy="206" r="4" fill="#FFFFFF"/>
+  <rect x="218" y="194" width="220" height="24" rx="12" fill="#D6E8FF"/>
+  <rect x="160" y="250" width="320" height="20" rx="10" fill="#EAF3FF"/>
+  <rect x="160" y="286" width="270" height="20" rx="10" fill="#EAF3FF"/>
+  <rect x="160" y="322" width="300" height="20" rx="10" fill="#EAF3FF"/>
+
+  <!-- shield with lock -->
+  <path d="M760 128 L940 188 L940 330 C940 440 860 510 760 548 C660 510 580 440 580 330 L580 188 Z" fill="#191F28" opacity="0.12" transform="translate(14,18)"/>
+  <path d="M760 128 L940 188 L940 330 C940 440 860 510 760 548 C660 510 580 440 580 330 L580 188 Z" fill="url(#sh)"/>
+  <path d="M760 168 L905 216 L905 330 C905 420 842 476 760 508 C678 476 615 420 615 330 L615 216 Z" fill="#FFFFFF" opacity="0.14"/>
+  <rect x="700" y="300" width="120" height="110" rx="22" fill="#FFFFFF"/>
+  <path d="M722 300 L722 268 C722 246 740 230 760 230 C780 230 798 246 798 268 L798 300" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="760" cy="346" r="14" fill="#191F28"/>
+  <rect x="754" y="350" width="12" height="32" rx="6" fill="#191F28"/>
+
+  <!-- chips -->
+  <rect x="980" y="230" width="170" height="64" rx="32" fill="#191F28" opacity="0.10" transform="translate(6,8)"/>
+  <rect x="980" y="230" width="170" height="64" rx="32" fill="#FFFFFF"/>
+  <circle cx="1018" cy="262" r="18" fill="#F04452"/>
+  <path d="M1010 254 L1026 270 M1026 254 L1010 270" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <text x="1048" y="273" font-family="DejaVu Sans Mono, monospace" font-size="30" font-weight="bold" fill="#191F28">break</text>
+
+  <rect x="980" y="330" width="170" height="64" rx="32" fill="#191F28" opacity="0.10" transform="translate(6,8)"/>
+  <rect x="980" y="330" width="170" height="64" rx="32" fill="#FFFFFF"/>
+  <circle cx="1018" cy="362" r="18" fill="#3FB950"/>
+  <path d="M1009 362 L1016 370 L1028 355" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1048" y="373" font-family="DejaVu Sans Mono, monospace" font-size="30" font-weight="bold" fill="#191F28">PQC</text>
+
+  <rect x="980" y="430" width="170" height="64" rx="32" fill="#191F28" opacity="0.10" transform="translate(6,8)"/>
+  <rect x="980" y="430" width="170" height="64" rx="32" fill="#FFFFFF"/>
+  <circle cx="1018" cy="462" r="18" fill="#3FB950"/>
+  <path d="M1009 462 L1016 470 L1028 455" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1048" y="473" font-family="DejaVu Sans Mono, monospace" font-size="30" font-weight="bold" fill="#191F28">audit</text>
+
+  <!-- code chip bottom -->
+  <rect x="160" y="500" width="340" height="70" rx="20" fill="#191F28"/>
+  <text x="188" y="545" font-family="DejaVu Sans Mono, monospace" font-size="28" fill="#EAF3FF">n = p × q <tspan fill="#F04452">?</tspan></text>
+</svg>

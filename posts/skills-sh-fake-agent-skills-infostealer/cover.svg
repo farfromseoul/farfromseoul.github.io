@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="140" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="120" cy="600" r="160" fill="#FFFFFF" opacity="0.4"/>
+
+  <!-- leaderboard panel -->
+  <rect x="148" y="108" width="540" height="480" rx="32" fill="#191F28" opacity="0.12"/>
+  <rect x="136" y="94" width="540" height="480" rx="32" fill="#FFFFFF"/>
+  <rect x="136" y="94" width="540" height="76" rx="32" fill="#3182F6"/>
+  <rect x="136" y="140" width="540" height="30" fill="#3182F6"/>
+  <text x="176" y="145" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">HOT ▲  skills</text>
+
+  <!-- rows -->
+  <g font-family="DejaVu Sans Mono, monospace" font-size="24">
+    <!-- row 1 fake -->
+    <rect x="166" y="196" width="480" height="70" rx="18" fill="#FDE7E9"/>
+    <circle cx="204" cy="231" r="20" fill="#F04452"/>
+    <text x="196" y="240" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">1</text>
+    <rect x="240" y="216" width="250" height="14" rx="7" fill="#F04452"/>
+    <rect x="240" y="238" width="160" height="10" rx="5" fill="#F04452" opacity="0.45"/>
+    <text x="520" y="242" font-weight="700" fill="#F04452">216K</text>
+    <!-- row 2 fake -->
+    <rect x="166" y="282" width="480" height="70" rx="18" fill="#FDE7E9"/>
+    <circle cx="204" cy="317" r="20" fill="#F04452"/>
+    <text x="196" y="326" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
+    <rect x="240" y="302" width="220" height="14" rx="7" fill="#F04452"/>
+    <rect x="240" y="324" width="130" height="10" rx="5" fill="#F04452" opacity="0.45"/>
+    <text x="520" y="328" font-weight="700" fill="#F04452">▲▲▲</text>
+    <!-- row 3 fake -->
+    <rect x="166" y="368" width="480" height="70" rx="18" fill="#FDE7E9"/>
+    <circle cx="204" cy="403" r="20" fill="#F04452"/>
+    <text x="196" y="412" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">3</text>
+    <rect x="240" y="388" width="200" height="14" rx="7" fill="#F04452"/>
+    <rect x="240" y="410" width="140" height="10" rx="5" fill="#F04452" opacity="0.45"/>
+    <text x="520" y="414" font-weight="700" fill="#F04452">▲▲▲</text>
+    <!-- row 4 real -->
+    <rect x="166" y="454" width="480" height="70" rx="18" fill="#EAF3FF"/>
+    <circle cx="204" cy="489" r="20" fill="#3FB950"/>
+    <text x="196" y="498" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">4</text>
+    <rect x="240" y="474" width="180" height="14" rx="7" fill="#1B64DA"/>
+    <rect x="240" y="496" width="110" height="10" rx="5" fill="#1B64DA" opacity="0.45"/>
+    <text x="536" y="500" font-weight="700" fill="#1B64DA">▲</text>
+  </g>
+
+  <!-- SKILL.md document with warning -->
+  <rect x="772" y="170" width="300" height="370" rx="28" fill="#191F28" opacity="0.12"/>
+  <rect x="760" y="156" width="300" height="370" rx="28" fill="#FFFFFF"/>
+  <rect x="760" y="156" width="300" height="64" rx="28" fill="#191F28"/>
+  <rect x="760" y="190" width="300" height="30" fill="#191F28"/>
+  <text x="790" y="199" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#FFFFFF">SKILL.md</text>
+  <rect x="790" y="250" width="220" height="14" rx="7" fill="#D6E8FF"/>
+  <rect x="790" y="280" width="180" height="14" rx="7" fill="#D6E8FF"/>
+  <rect x="784" y="312" width="252" height="54" rx="14" fill="#FDE7E9"/>
+  <text x="800" y="347" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" fill="#F04452">run on install</text>
+  <rect x="790" y="390" width="200" height="14" rx="7" fill="#D6E8FF"/>
+  <!-- download arrow to exe -->
+  <rect x="800" y="430" width="220" height="62" rx="18" fill="#191F28"/>
+  <path d="M832 446 v22 m-10 -10 l10 12 l10 -12" stroke="#F04452" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="860" y="470" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#FFFFFF">.exe</text>
+
+  <!-- warning badge -->
+  <circle cx="1062" cy="160" r="54" fill="#F04452"/>
+  <path d="M1062 128 v40" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="1062" cy="190" r="7" fill="#FFFFFF"/>
+
+  <!-- chips -->
+  <rect x="760" y="560" width="190" height="56" rx="28" fill="#3182F6"/>
+  <text x="788" y="597" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#FFFFFF">4,980+</text>
+  <rect x="966" y="560" width="150" height="56" rx="28" fill="#191F28"/>
+  <text x="992" y="597" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#FFFFFF">~101M</text>
+</svg>
